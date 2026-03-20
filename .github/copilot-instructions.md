@@ -1,0 +1,8 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements.
+- [x] Scaffold the Project (using `uv init --app .`).
+- [ ] Install Required Extensions (Skipped by user).
+- [x] Compile the Project (using `uv run main.py`).
+- [ ] Create and Run Task (Not required for this minimal setup).
+- [ ] Launch the Project (Verified manually).
+- [x] Ensure Documentation is Complete (README.md and .github/copilot-instructions.md).
